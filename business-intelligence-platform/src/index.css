@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "29LT Bukra";
+  src: url("/fonts/29ltbukralight.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "29LT Bukra";
+  src: url("/fonts/29ltbukraregular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "29LT Bukra";
+  src: url("/fonts/29ltbukrabold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "29LT Bukra";
+  src: url("/fonts/29ltbukrabolditalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: "29LT Bukra", "Public Sans", "Noto Sans Arabic", sans-serif;
+  --font-display: "29LT Bukra", "Public Sans", "Noto Sans Arabic", sans-serif;
+  --font-body: "29LT Bukra", "Public Sans", "Noto Sans Arabic", sans-serif;
+
+  --color-border: #e5e7eb;
+  --color-input: #e5e7eb;
+  --color-ring: #2B6D63;
+  --color-background: #ffffff;
+  --color-foreground: #111418;
+  
+  --color-primary: #2B6D63;
+  --color-primary-hover: #20524b;
+  --color-primary-light: #e0f2f1;
+  --color-primary-foreground: #ffffff;
+  
+  --color-secondary: #00A19B;
+  --color-secondary-foreground: #ffffff;
+  
+  --color-accent: #f1f5f9;
+  --color-accent-foreground: #111418;
+  --color-accent-blue: #016BA3;
+  
+  --color-brand-blue: #016BA3;
+  --color-brand-blue-light: #e6f4f9;
+  
+  --color-destructive: #9B304A;
+  --color-destructive-foreground: #ffffff;
+  
+  --color-muted: #f1f5f9;
+  --color-muted-foreground: #64748b;
+  
+  --color-popover: #ffffff;
+  --color-popover-foreground: #111418;
+  
+  --color-card: #ffffff;
+  --color-card-foreground: #111418;
+  
+  --color-saip-grey: #8E8E8E;
+  --color-background-light: #f6f7f8;
+  --color-background-dark: #101922;
+  --color-border-light: #e5e7eb;
+  
+  --radius-sm: 0.25rem;
+  --radius: 0.375rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-2xl: 1rem;
+}

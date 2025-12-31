@@ -1,0 +1,145 @@
+{
+  "common": {
+    "welcome": "Welcome",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "showDetails": "Show details"
+  },
+  "navigation": {
+    "landing": "Home",
+    "trademarksAppeals": "Trademarks Appeals"
+  },
+  "header": {
+    "title": "Business Intelligence & Analytics Platform",
+    "switchLanguage": "العربية"
+  },
+  "footer": {
+    "copyright": "All rights reserved to the Saudi Authority for Intellectual Property 2025"
+  },
+  "sidebar": {
+    "title": "Business Intelligence\n& Analytics Platform",
+    "sections": {
+      "ipOperations": "Intellectual Property Operations",
+      "strategyPolicies": "Strategy & Policies",
+      "corporateResources": "Corporate Resources",
+      "corporateAffairs": "Corporate Affairs",
+      "fifthSector": "Fifth Sector"
+    },
+    "items": {
+      "ipStats": "IP Statistics",
+      "patents": "Patents",
+      "trademarks": "Trademarks",
+      "designs": "Designs",
+      "copyrights": "Copyrights",
+      "strategyOffice": "Strategy Management Office",
+      "finance": "Financial Affairs",
+      "it": "Information Technology",
+      "digitalEngagement": "Digital Engagement",
+      "ipDisputes": "IP Disputes",
+      "qualityExcellence": "Quality & Institutional Excellence",
+      "beneficiaryAffairs": "Beneficiary Affairs",
+      "ipEmpowerment": "IP Empowerment",
+      "ceoOffice": "CEO Office"
+    },
+    "user": {
+      "name": "Ahmed Mohammed",
+      "email": "ahmed.m@ip.gov.sa"
+    },
+    "logout": "Logout"
+  },
+  "landing": {
+    "title": "Welcome to Business Intelligence & Analytics Platform",
+    "subtitle": "Your comprehensive solution for data-driven insights and business analytics",
+    "description": "Harness the power of advanced analytics to make informed decisions. Our platform provides real-time dashboards, comprehensive reports, and intelligent insights to drive your business forward.",
+    "features": {
+      "title": "Key Features",
+      "analytics": "Advanced Analytics",
+      "analyticsDesc": "Powerful data analysis tools with real-time processing",
+      "reports": "Comprehensive Reports",
+      "reportsDesc": "Generate detailed reports with customizable templates",
+      "insights": "Smart Insights",
+      "insightsDesc": "AI-powered recommendations and predictive analytics"
+    },
+    "getStarted": "Get Started"
+  },
+  "trademarksAppeals": {
+    "title": "Trademarks Appeals",
+    "subtitle": "Manage and track trademark appeal cases",
+    "description": "This section allows you to view, manage, and track all trademark appeal cases. Use the tools provided to search, filter, and process appeals efficiently.",
+    "placeholder": "Trademarks appeals content will be displayed here.",
+    "pageTitle": "Intellectual Property Disputes Dashboard",
+    "breadcrumb": {
+      "home": "Home",
+      "ipDisputes": "IP Disputes",
+      "trademarksAppeals": "Trademarks Appeals"
+    },
+    "filters": {
+      "year": "Year",
+      "quarter": "Quarter",
+      "allQuarters": "Select All",
+      "q1": "First Quarter (Q1)",
+      "q2": "Second Quarter (Q2)",
+      "q3": "Third Quarter (Q3)",
+      "q4": "Fourth Quarter (Q4)",
+      "filter": "Filter",
+      "advancedSearch": "Advanced Search",
+      "clearFilter": "Clear Filter",
+      "showResults": "Show Results"
+    },
+    "stats": {
+      "total": "Total Appeals",
+      "ongoing": "Ongoing Appeals",
+      "accepted": "Accepted Appeals",
+      "rejected": "Rejected Appeals",
+      "completionRate": "Completion Rate",
+      "acceptanceRate": "Acceptance Rate",
+      "rejectionDecrease": "Rejection Decrease",
+      "comparedToPrevious": "compared to previous month"
+    },
+    "ongoingPage": {
+      "title": "Ongoing Appeals",
+      "searchLabel": "Search by Application Number",
+      "searchPlaceholder": "Application Number",
+      "dateRangeLabel": "Date Range",
+      "dateFrom": "From Date",
+      "dateTo": "To Date",
+      "searchButton": "Search",
+      "resetButton": "Reset",
+      "totalRecords": "Total {{total}} records",
+      "showDetails": "Show All Details",
+      "hideDetails": "Hide Details",
+      "expandAll": "Expand All",
+      "collapseAll": "Collapse All",
+      "columns": {
+        "requestNumber": "Request Number",
+        "appealDate": "Appeal Date",
+        "category": "Category",
+        "arabicName": "Trademark Name",
+        "englishName": "Trademark Name EN",
+        "notes": "Notes",
+        "trademarkImage": "Trademark Image",
+        "rejectionReasonImage": "Rejection Reason Image"
+      }
+    },
+    "chart": {
+      "title": "Monthly Appeals Statistics",
+      "subtitle": "Track total appeals throughout the selected period",
+      "totalAppeals": "Total Appeals",
+      "accepted": "Accepted"
+    },
+    "months": {
+      "january": "January",
+      "february": "February",
+      "march": "March",
+      "april": "April",
+      "may": "May",
+      "june": "June",
+      "july": "July",
+      "august": "August",
+      "september": "September",
+      "october": "October",
+      "november": "November",
+      "december": "December"
+    }
+  }
+}

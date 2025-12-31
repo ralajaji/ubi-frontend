@@ -1,0 +1,145 @@
+{
+  "common": {
+    "welcome": "مرحباً",
+    "loading": "جاري التحميل...",
+    "error": "حدث خطأ",
+    "showDetails": "عرض التفاصيل"
+  },
+  "navigation": {
+    "landing": "الرئيسية",
+    "trademarksAppeals": "تظلمات العلامات التجارية"
+  },
+  "header": {
+    "title": "منصة ذكاء الأعمال والتحليلات",
+    "switchLanguage": "English"
+  },
+  "footer": {
+    "copyright": "جميع الحقوق محفوظة للهيئة السعودية للملكية الفكرية 2025"
+  },
+  "sidebar": {
+    "title": "منصة ذكاء الأعمال\nوالتحليلات",
+    "sections": {
+      "ipOperations": "عمليات الملكية الفكرية",
+      "strategyPolicies": "الاستراتيجية والسياسات",
+      "corporateResources": "الموارد المؤسسية",
+      "corporateAffairs": "الشؤون المؤسسية",
+      "fifthSector": "القطاع الخامس"
+    },
+    "items": {
+      "ipStats": "احصائيات الملكية الفكرية",
+      "patents": "براءات الاختراع",
+      "trademarks": "العلامات التجارية",
+      "designs": "التصاميم",
+      "copyrights": "حقوق المؤلف",
+      "strategyOffice": "مكتب ادارة الاستراتيجية",
+      "finance": "الشؤون المالية",
+      "it": "تقنية المعلومات",
+      "digitalEngagement": "التفاعل الرقمي",
+      "ipDisputes": "نزاعات الملكية الفكرية",
+      "qualityExcellence": "الجودة والتميز المؤسسي",
+      "beneficiaryAffairs": "شؤون المستفيدين",
+      "ipEmpowerment": "تمكين الملكية الفكرية",
+      "ceoOffice": "مكتب الرئيس التنفيذي"
+    },
+    "user": {
+      "name": "أحمد محمد",
+      "email": "ahmed.m@ip.gov.sa"
+    },
+    "logout": "تسجيل خروج"
+  },
+  "landing": {
+    "title": "مرحباً بك في منصة ذكاء الأعمال والتحليلات",
+    "subtitle": "حلك الشامل للرؤى المستندة إلى البيانات وتحليلات الأعمال",
+    "description": "استفد من قوة التحليلات المتقدمة لاتخاذ قرارات مستنيرة. توفر منصتنا لوحات معلومات في الوقت الفعلي وتقارير شاملة ورؤى ذكية لدفع أعمالك إلى الأمام.",
+    "features": {
+      "title": "الميزات الرئيسية",
+      "analytics": "تحليلات متقدمة",
+      "analyticsDesc": "أدوات تحليل بيانات قوية مع معالجة في الوقت الفعلي",
+      "reports": "تقارير شاملة",
+      "reportsDesc": "إنشاء تقارير مفصلة مع قوالب قابلة للتخصيص",
+      "insights": "رؤى ذكية",
+      "insightsDesc": "توصيات مدعومة بالذكاء الاصطناعي وتحليلات تنبؤية"
+    },
+    "getStarted": "ابدأ الآن"
+  },
+  "trademarksAppeals": {
+    "title": "تظلمات العلامات التجارية",
+    "subtitle": "إدارة وتتبع قضايا تظلمات العلامات التجارية",
+    "description": "يتيح لك هذا القسم عرض وإدارة وتتبع جميع قضايا تظلمات العلامات التجارية. استخدم الأدوات المتوفرة للبحث والتصفية ومعالجة التظلمات بكفاءة.",
+    "placeholder": "سيتم عرض محتوى تظلمات العلامات التجارية هنا.",
+    "pageTitle": "لوحة بيانات نزاعات الملكية الفكرية",
+    "breadcrumb": {
+      "home": "الرئيسية",
+      "ipDisputes": "نزاعات الملكية الفكرية",
+      "trademarksAppeals": "تظلمات العلامات التجارية"
+    },
+    "filters": {
+      "year": "السنة",
+      "quarter": "الربع السنوي",
+      "allQuarters": "اختر الكل",
+      "q1": "الربع الأول (Q1)",
+      "q2": "الربع الثاني (Q2)",
+      "q3": "الربع الثالث (Q3)",
+      "q4": "الربع الرابع (Q4)",
+      "filter": "تصفية",
+      "advancedSearch": "بحث متقدم",
+      "clearFilter": "مسح التصفية",
+      "showResults": "عرض النتائج"
+    },
+    "stats": {
+      "total": "إجمالي التظلمات",
+      "ongoing": "التظلمات الجارية",
+      "accepted": "التظلمات المقبولة",
+      "rejected": "التظلمات المرفوضة",
+      "completionRate": "معدل الإنجاز",
+      "acceptanceRate": "معدل القبول",
+      "rejectionDecrease": "انخفاض الرفض",
+      "comparedToPrevious": "مقارنة بالشهر السابق"
+    },
+    "ongoingPage": {
+      "title": "التظلمات الجارية",
+      "searchLabel": "بحث برقم الطلب",
+      "searchPlaceholder": "رقم الطلب",
+      "dateRangeLabel": "الفترة الزمنية",
+      "dateFrom": "من تاريخ",
+      "dateTo": "إلى تاريخ",
+      "searchButton": "بحث",
+      "resetButton": "إعادة تعيين",
+      "totalRecords": "إجمالي {{total}} سجل",
+      "showDetails": "عرض جميع التفاصيل",
+      "hideDetails": "إخفاء التفاصيل",
+      "expandAll": "توسيع الكل",
+      "collapseAll": "طي الكل",
+      "columns": {
+        "requestNumber": "رقم التظلم",
+        "appealDate": "تاريخ التظلم",
+        "category": "الفئة",
+        "arabicName": "اسم العلامة",
+        "englishName": "اسم العلامة EN",
+        "notes": "الملاحظات",
+        "trademarkImage": "صورة العلامة",
+        "rejectionReasonImage": "صورة العلامة سبب الرفض"
+      }
+    },
+    "chart": {
+      "title": "إجمالي التظلمات حسب الشهر",
+      "subtitle": "متابعة إجمالي التظلمات خلال الفترة المحددة",
+      "totalAppeals": "إجمالي التظلمات",
+      "accepted": "مقبولة"
+    },
+    "months": {
+      "january": "يناير",
+      "february": "فبراير",
+      "march": "مارس",
+      "april": "أبريل",
+      "may": "مايو",
+      "june": "يونيو",
+      "july": "يوليو",
+      "august": "أغسطس",
+      "september": "سبتمبر",
+      "october": "أكتوبر",
+      "november": "نوفمبر",
+      "december": "ديسمبر"
+    }
+  }
+}
